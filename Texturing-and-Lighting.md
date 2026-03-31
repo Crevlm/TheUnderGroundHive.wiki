@@ -1,21 +1,42 @@
-T&L Information
+### Immersion and Theme
 
-## Texturing & Lighting
+The goal of the texturing in *The Hive* was to reinforce a biker bar setting, with a focus on two bar areas and a central pool hall as the primary thematic spaces.
 
-### Immersion and theme
-
-One of my goals when texturing The Hive was to make it grungy and dark to embody this sort of dark biker bar aesthetic.The aim was to have it dark and sort of abandoned feeling with inlaid lighting
-<img width="1648" height="1092" alt="image" src="https://github.com/user-attachments/assets/c4bb7a8a-7312-4c3d-a2b5-365b339f1bf0" />
-
-
-I went with more stone, gravel, and wood textures to mimic the real materials that would likely be used in a place like this. I incorporated some more 'quake' -esque textures such as the more sci-fi style lighting on the outdoor stage to bring a little bit of a unique spin on it. 
-
-<img width="2528" height="1310" alt="image" src="https://github.com/user-attachments/assets/a971ad66-f68f-4d3b-8df9-d23a8e592814" />
+<p align="center">
+  
+<img width="1778" height="1344" alt="image" src="https://github.com/user-attachments/assets/ee596055-e033-403d-97f7-8ac144bea058" />
 
 
-### Guidance and orientation
+</p>
 
-I made an effort to allow the light to sort of guide the player but also allow them some areas to sneak around. I lit up most of the doorways to signal that the space continues. 
+In this pool hall area, worn wood textures on the tables and darker, rough flooring establish a grounded, heavily used environment. The consistent use of brick and stone on the walls reinforces a utilitarian, low-maintenance interior typical of a biker bar.
 
-<img width="2366" height="1312" alt="image" src="https://github.com/user-attachments/assets/c26941ec-347a-40ae-bb10-378e6d79967e" />
+The muted color palette and repeated material use across the space help unify the environment, making it feel cohesive and lived-in rather than segmented or artificial.
+
+In this section, materials like worn wood, stone, and rough flooring were used to reflect a heavily used, low-maintenance environment. The bar areas use darker, denser textures to create a grounded, enclosed feeling, while the pool hall is slightly more open but still maintains the same worn, gritty material language.
+
+Together, these texture choices support the theme by making the space feel functional, lived-in, and consistent with a biker bar environment rather than a clean or polished setting.
+
+
+
+### Guidance and Orientation
+
+A goal of the texturing in *The Hive* was to use material contrast and surface changes to help guide the player and define important areas of interaction.
+
+<p align="center">
+  
+<img width="1856" height="1308" alt="image" src="https://github.com/user-attachments/assets/e769f8b7-a593-442b-b3cb-1f9cbcddcff1" />
+
+</p>
+
+In this section, the contrast between the darker floor and the lighter raised platforms helps establish focal points where items are placed, naturally drawing player attention. The change in elevation combined with slightly differentiated surface textures reinforces these areas as points of interest.
+
+Additionally, the transition between floor materials and the stepped geometry helps communicate movement between levels, supporting player orientation within the space.
+
+This aligns with Romero’s design rule of using visual cues to guide the player. The combination of texture contrast, elevation, and item placement works together to suggest where players should move and engage without requiring explicit direction.
+
+
+
+
+
 
