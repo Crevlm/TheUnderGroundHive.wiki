@@ -26,3 +26,7 @@ Based on this feedback, I made the following changes:
 ![Spawn Safety Rating](https://github.com/user-attachments/assets/5954c4f8-2a42-40cf-a1ba-357cfa121717)
 
 Players reported a high sense of spawn safety, with an average rating of 9.25. This indicates that spawn placement is generally effective and not a priority for iteration compared to larger flow and navigation issues.
+
+<img width="1726" height="786" alt="image" src="https://github.com/user-attachments/assets/2d152d44-76b1-443d-9a93-b5d44354b2eb" />
+
+Players found the geometry used in the building of this level addressed the theme correctly and memorably 
