@@ -23,8 +23,6 @@ Based on this feedback, I made the following changes:
 - Poor lighting directly impacts both navigation and engagement.
 
 
-![Spawn Safety Rating](
-<img width="1786" height="634" alt="image" src="https://github.com/user-attachments/assets/5954c4f8-2a42-40cf-a1ba-357cfa121717" />
-)
+![Spawn Safety Rating](https://github.com/user-attachments/assets/5954c4f8-2a42-40cf-a1ba-357cfa121717)
 
 Players reported a high sense of spawn safety, with an average rating of 9.25. This indicates that spawn placement is generally effective and not a priority for iteration compared to larger flow and navigation issues.
