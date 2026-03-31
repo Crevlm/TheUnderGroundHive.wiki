@@ -30,3 +30,8 @@ Players reported a high sense of spawn safety, with an average rating of 9.25. T
 <img width="1726" height="786" alt="image" src="https://github.com/user-attachments/assets/2d152d44-76b1-443d-9a93-b5d44354b2eb" />
 
 Players found the geometry used in the building of this level addressed the theme correctly and memorably 
+
+
+- Validate whether the new interior pathway increases building usage.
+- Evaluate if added cover improves combat flow in the outdoor area.
+- Confirm that lighting adjustments improve visibility without reducing atmosphere.
